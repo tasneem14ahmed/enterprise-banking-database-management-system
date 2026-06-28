@@ -54,11 +54,9 @@ The database consists of the following tables:
 EnterpriseBankDB
 │
 ├── 01_schema.sql
-├── 02_insert_data.sql
-├── 03_triggers.sql
-├── 04_stored_procedures.sql
-├── 05_functions.sql
-├── 06_queries.sql
+├── 02_triggers.sql
+├── 03_stored_procedures.sql
+├── 04_functions.sql
 ├── README.md
 └── ERD.png
 ```
